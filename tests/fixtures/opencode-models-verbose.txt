@@ -1,0 +1,42 @@
+opencode/example-model-e
+{
+  "id": "example-model-e",
+  "providerID": "opencode",
+  "name": "Example Model E",
+  "status": "active",
+  "capabilities": {
+    "toolcall": true,
+    "input": {
+      "text": true
+    },
+    "output": {
+      "text": true
+    }
+  },
+  "variants": {
+    "low": {},
+    "medium": {},
+    "high": {}
+  }
+}
+openai/example-model-d
+{
+  "id": "example-model-d",
+  "providerID": "openai",
+  "name": "example-model-i Mini",
+  "status": "active",
+  "capabilities": {
+    "toolcall": true,
+    "input": {
+      "text": true
+    },
+    "output": {
+      "text": true
+    }
+  },
+  "variants": {
+    "low": {},
+    "medium": {},
+    "high": {}
+  }
+}

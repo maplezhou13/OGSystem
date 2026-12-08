@@ -1,0 +1,24 @@
+{
+  "ogsContractVersion": 2,
+  "schemaVersion": 1,
+  "defaults": { "harnessTemplate": "harness.codex.example-model-a" },
+  "harnessTemplates": {
+    "harness.codex.example-model-a": {
+      "ogsContractVersion": 2,
+      "schemaVersion": 1,
+      "kind": "harness",
+      "templateId": "harness.codex.example-model-a",
+      "backend": "codex",
+      "model": "example-model-a",
+      "allowedTools": [],
+      "environment": { "filesystem": { "read": true, "write": true }, "process": "allow", "network": "deny" }
+    }
+  },
+  "roles": {
+    "review-dispatch": { "kind": "harness", "harnessTemplate": "harness.codex.example-model-a" },
+    "reviewer-alpha": { "kind": "harness", "harnessTemplate": "harness.codex.example-model-a" },
+    "reviewer-beta": { "kind": "harness", "harnessTemplate": "harness.codex.example-model-a" },
+    "reviewer-gamma": { "kind": "harness", "harnessTemplate": "harness.codex.example-model-a" },
+    "chief-decision": { "kind": "harness", "harnessTemplate": "harness.codex.example-model-a" }
+  }
+}
